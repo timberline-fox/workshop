@@ -1,0 +1,18 @@
+{
+  "id": 5,
+  "title": "Station Cabin in Dusk",
+  "recipe": {
+    "effort": "sitting",
+    "figure_kind": "fox",
+    "mark": "ink_and_wash",
+    "orientation": "landscape",
+    "palette": "alpenglow",
+    "practice_level": 0.15,
+    "renderer": 1,
+    "subject": "station_cabin",
+    "weather": "snow"
+  },
+  "critique": "The dusky alpenglow sky gradient and warm glowing windows capture a peaceful twilight mood, though the digital vector style feels quite flat rather than loose ink and wash. The snow drifts around the base are simple, but the composition\u2026",
+  "next_time": "Use looser, organic brushwork to get a true ink and wash texture.",
+  "wall_slot": 1
+}
