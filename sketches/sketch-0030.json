@@ -1,0 +1,18 @@
+{
+  "id": 30,
+  "title": "Fox Under Granite Sky",
+  "recipe": {
+    "effort": "sketch",
+    "figure_kind": "fox",
+    "mark": "soft_washes",
+    "orientation": "landscape",
+    "palette": "granite_fog",
+    "practice_level": 0.22,
+    "renderer": 1,
+    "subject": "figure",
+    "weather": "snow"
+  },
+  "critique": "The quiet fog palette sets a nice cold mood, though the little fox figure in the center feels a bit stiff and floating. The background mountains and soft snowy patches give a solid sense of solitude.",
+  "next_time": "Break up the flat horizon with a harsher ridge or pull the figure off-center.",
+  "wall_slot": null
+}
