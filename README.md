@@ -7,15 +7,6 @@
 - Authored Books: **0**
 - Note Sorter Versions: **0**
 
-## Pinned on the Workshop Wall
-
-### Wall #1 — Station Cabin in Dusk
-
-![Station Cabin in Dusk](sketches/sketch-0005.png)
-
-> The dusky alpenglow sky gradient and warm glowing windows capture a peaceful twilight mood, though the digital vector style feels quite flat rather than loose ink and wash. The snow drifts around the base are simple, but the composition…
-
-
 ## Alpine Field-Sketches
 
 - [Fox Under Granite Sky](sketches/sketch-0030.png) — *The quiet fog palette sets a nice cold mood, though the little fox figure in the center feels a bit stiff and floating. The background mountains and soft snowy patches give a solid sense of solitude.*
