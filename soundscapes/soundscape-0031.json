@@ -1,0 +1,1471 @@
+{
+  "id": 31,
+  "title": "7 MHz Alpine Skywave",
+  "score": {
+    "bars": 8,
+    "daw_params": {
+      "bars": 8,
+      "form": "build",
+      "key": "D",
+      "master": {
+        "filter_cutoff_hz": 2830,
+        "reverb_mix": 0.37,
+        "tape_warmth": 0.44
+      },
+      "mode": "dorian",
+      "morse_word": "SKIP",
+      "progression": "alpine_rising",
+      "static_density": 0.25,
+      "swing": 0.07,
+      "tempo_bpm": 68,
+      "tracks": {
+        "guitar": {
+          "gain": 0.63,
+          "muted": false,
+          "muted_strum_ratio": 0.31,
+          "strum_density": 0.78,
+          "voice": "acoustic_strum"
+        },
+        "lead": {
+          "density": 0.59,
+          "gain": 0.54,
+          "motif": [
+            6,
+            3,
+            2,
+            3
+          ],
+          "muted": false,
+          "octave": 2,
+          "voice": "analog_lead"
+        },
+        "pad": {
+          "gain": 0.47,
+          "muted": false,
+          "voice": "warm_saw"
+        },
+        "percussion": {
+          "density": 0.52,
+          "gain": 0.4,
+          "kit": "cabin_wood",
+          "muted": false
+        }
+      },
+      "wind_bed": 0.41
+    },
+    "drone_hz": [
+      146.83,
+      220.0
+    ],
+    "duration_seconds": 28.24,
+    "form": "build",
+    "key": "D",
+    "master": {
+      "filter_cutoff_hz": 2830,
+      "reverb_mix": 0.37,
+      "tape_warmth": 0.44
+    },
+    "mode": "dorian",
+    "morse_hz": 587.32,
+    "morse_pulses": [
+      {
+        "dur": 0.14,
+        "t": 3.53
+      },
+      {
+        "dur": 0.14,
+        "t": 3.81
+      },
+      {
+        "dur": 0.14,
+        "t": 4.09
+      },
+      {
+        "dur": 0.42,
+        "t": 4.72
+      },
+      {
+        "dur": 0.14,
+        "t": 5.28
+      },
+      {
+        "dur": 0.42,
+        "t": 5.56
+      },
+      {
+        "dur": 0.14,
+        "t": 6.47
+      },
+      {
+        "dur": 0.14,
+        "t": 6.75
+      },
+      {
+        "dur": 0.14,
+        "t": 7.38
+      },
+      {
+        "dur": 0.42,
+        "t": 7.66
+      },
+      {
+        "dur": 0.42,
+        "t": 8.22
+      },
+      {
+        "dur": 0.14,
+        "t": 8.78
+      }
+    ],
+    "morse_word": "SKIP",
+    "notes": [
+      {
+        "dur": 0.42,
+        "hz": 783.98,
+        "t": 7.5,
+        "vel": 0.39
+      },
+      {
+        "dur": 0.42,
+        "hz": 698.45,
+        "t": 7.941,
+        "vel": 0.47
+      },
+      {
+        "dur": 0.63,
+        "hz": 783.98,
+        "t": 8.382,
+        "vel": 0.45
+      },
+      {
+        "dur": 0.42,
+        "hz": 783.98,
+        "t": 11.471,
+        "vel": 0.45
+      },
+      {
+        "dur": 0.84,
+        "hz": 698.45,
+        "t": 11.912,
+        "vel": 0.36
+      },
+      {
+        "dur": 0.84,
+        "hz": 783.98,
+        "t": 12.794,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.84,
+        "hz": 1046.49,
+        "t": 14.118,
+        "vel": 0.47
+      },
+      {
+        "dur": 0.63,
+        "hz": 783.98,
+        "t": 15.0,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.42,
+        "hz": 698.45,
+        "t": 15.669,
+        "vel": 0.36
+      },
+      {
+        "dur": 0.42,
+        "hz": 783.98,
+        "t": 16.11,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.84,
+        "hz": 783.98,
+        "t": 19.412,
+        "vel": 0.52
+      },
+      {
+        "dur": 0.42,
+        "hz": 1046.49,
+        "t": 21.176,
+        "vel": 0.36
+      },
+      {
+        "dur": 0.63,
+        "hz": 783.98,
+        "t": 22.5,
+        "vel": 0.54
+      },
+      {
+        "dur": 0.84,
+        "hz": 1046.49,
+        "t": 25.147,
+        "vel": 0.44
+      },
+      {
+        "dur": 0.84,
+        "hz": 783.98,
+        "t": 26.029,
+        "vel": 0.48
+      },
+      {
+        "dur": 0.63,
+        "hz": 698.45,
+        "t": 26.912,
+        "vel": 0.44
+      },
+      {
+        "dur": 0.42,
+        "hz": 783.98,
+        "t": 27.58,
+        "vel": 0.41
+      }
+    ],
+    "outcome": "good",
+    "progression": "alpine_rising",
+    "revision": 1,
+    "static_density": 0.25,
+    "studio_log": [
+      {
+        "change": "Slow, atmospheric Dorian synth drone with pulsing Morse rhythm representing 7 MHz skywave reflections.",
+        "critique": "The Morse pulse cuts through nicely, but that acoustic strum at gain 0.63 feels a bit too eager against the murky 2830 Hz lowpass cutoff. It's almost cozy, which means I probably need to wreck it a little next time.",
+        "next_time": "Drop the guitar gain to 0.48 and notch up the palm-muted ratio to clean up the midrange bleed.",
+        "revision": 1
+      }
+    ],
+    "swing": 0.07,
+    "tempo_bpm": 68,
+    "tracks": {
+      "guitar": {
+        "actual_muted_ratio": 0.2,
+        "events": [
+          {
+            "dur": 1.19,
+            "hz": 146.83,
+            "muted": false,
+            "t": 3.529,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.64,
+            "hz": 174.61,
+            "muted": false,
+            "t": 3.545,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.74,
+            "hz": 220.0,
+            "muted": false,
+            "t": 3.561,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 146.83,
+            "muted": true,
+            "t": 4.412,
+            "vel": 0.47
+          },
+          {
+            "dur": 0.9,
+            "hz": 146.83,
+            "muted": false,
+            "t": 4.853,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.61,
+            "hz": 174.61,
+            "muted": false,
+            "t": 4.869,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.6,
+            "hz": 220.0,
+            "muted": false,
+            "t": 4.885,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.14,
+            "hz": 146.83,
+            "muted": false,
+            "t": 5.294,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.65,
+            "hz": 174.61,
+            "muted": false,
+            "t": 5.31,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.66,
+            "hz": 220.0,
+            "muted": false,
+            "t": 5.326,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.95,
+            "hz": 146.83,
+            "muted": false,
+            "t": 6.176,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.69,
+            "hz": 174.61,
+            "muted": false,
+            "t": 6.192,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.08,
+            "hz": 220.0,
+            "muted": false,
+            "t": 6.208,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.09,
+            "hz": 146.83,
+            "muted": false,
+            "t": 6.845,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.07,
+            "hz": 174.61,
+            "muted": false,
+            "t": 6.861,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.04,
+            "hz": 220.0,
+            "muted": false,
+            "t": 6.877,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.66,
+            "hz": 195.99,
+            "muted": false,
+            "t": 7.059,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.82,
+            "hz": 246.94,
+            "muted": false,
+            "t": 7.075,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.78,
+            "hz": 293.66,
+            "muted": false,
+            "t": 7.091,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 195.99,
+            "muted": true,
+            "t": 7.5,
+            "vel": 0.47
+          },
+          {
+            "dur": 1.07,
+            "hz": 195.99,
+            "muted": false,
+            "t": 7.941,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.84,
+            "hz": 246.94,
+            "muted": false,
+            "t": 7.957,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.77,
+            "hz": 293.66,
+            "muted": false,
+            "t": 7.973,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.76,
+            "hz": 195.99,
+            "muted": false,
+            "t": 8.824,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.68,
+            "hz": 246.94,
+            "muted": false,
+            "t": 8.84,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.18,
+            "hz": 293.66,
+            "muted": false,
+            "t": 8.856,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.93,
+            "hz": 195.99,
+            "muted": false,
+            "t": 9.265,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.93,
+            "hz": 246.94,
+            "muted": false,
+            "t": 9.281,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.9,
+            "hz": 293.66,
+            "muted": false,
+            "t": 9.297,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.87,
+            "hz": 195.99,
+            "muted": false,
+            "t": 9.706,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.72,
+            "hz": 246.94,
+            "muted": false,
+            "t": 9.722,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.14,
+            "hz": 293.66,
+            "muted": false,
+            "t": 9.738,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.92,
+            "hz": 195.99,
+            "muted": false,
+            "t": 10.147,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.85,
+            "hz": 246.94,
+            "muted": false,
+            "t": 10.163,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.71,
+            "hz": 293.66,
+            "muted": false,
+            "t": 10.179,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.14,
+            "hz": 195.99,
+            "muted": false,
+            "t": 10.375,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.79,
+            "hz": 246.94,
+            "muted": false,
+            "t": 10.391,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.59,
+            "hz": 293.66,
+            "muted": false,
+            "t": 10.407,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.75,
+            "hz": 195.99,
+            "muted": false,
+            "t": 10.588,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.91,
+            "hz": 246.94,
+            "muted": false,
+            "t": 10.604,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.7,
+            "hz": 293.66,
+            "muted": false,
+            "t": 10.62,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 195.99,
+            "muted": true,
+            "t": 11.471,
+            "vel": 0.51
+          },
+          {
+            "dur": 0.77,
+            "hz": 195.99,
+            "muted": false,
+            "t": 11.912,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.59,
+            "hz": 246.94,
+            "muted": false,
+            "t": 11.928,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.8,
+            "hz": 293.66,
+            "muted": false,
+            "t": 11.944,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 195.99,
+            "muted": true,
+            "t": 12.353,
+            "vel": 0.46
+          },
+          {
+            "dur": 0.85,
+            "hz": 195.99,
+            "muted": false,
+            "t": 12.794,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.91,
+            "hz": 246.94,
+            "muted": false,
+            "t": 12.81,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.8,
+            "hz": 293.66,
+            "muted": false,
+            "t": 12.826,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.17,
+            "hz": 195.99,
+            "muted": false,
+            "t": 13.235,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.75,
+            "hz": 246.94,
+            "muted": false,
+            "t": 13.251,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.61,
+            "hz": 293.66,
+            "muted": false,
+            "t": 13.267,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.72,
+            "hz": 195.99,
+            "muted": false,
+            "t": 13.676,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.03,
+            "hz": 246.94,
+            "muted": false,
+            "t": 13.692,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.83,
+            "hz": 293.66,
+            "muted": false,
+            "t": 13.708,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.09,
+            "hz": 220.0,
+            "muted": false,
+            "t": 14.118,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.09,
+            "hz": 261.62,
+            "muted": false,
+            "t": 14.134,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.02,
+            "hz": 293.66,
+            "muted": false,
+            "t": 14.15,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.81,
+            "hz": 220.0,
+            "muted": false,
+            "t": 15.441,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.04,
+            "hz": 261.62,
+            "muted": false,
+            "t": 15.457,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.82,
+            "hz": 293.66,
+            "muted": false,
+            "t": 15.473,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.83,
+            "hz": 220.0,
+            "muted": false,
+            "t": 15.882,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.02,
+            "hz": 261.62,
+            "muted": false,
+            "t": 15.898,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.07,
+            "hz": 293.66,
+            "muted": false,
+            "t": 15.914,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 220.0,
+            "muted": true,
+            "t": 16.324,
+            "vel": 0.38
+          },
+          {
+            "dur": 1.16,
+            "hz": 220.0,
+            "muted": false,
+            "t": 16.765,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.07,
+            "hz": 261.62,
+            "muted": false,
+            "t": 16.781,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.71,
+            "hz": 293.66,
+            "muted": false,
+            "t": 16.797,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.05,
+            "hz": 220.0,
+            "muted": false,
+            "t": 17.206,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.12,
+            "hz": 261.62,
+            "muted": false,
+            "t": 17.222,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.17,
+            "hz": 293.66,
+            "muted": false,
+            "t": 17.238,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.085,
+            "hz": 220.0,
+            "muted": true,
+            "t": 17.433,
+            "vel": 0.42
+          },
+          {
+            "dur": 1.05,
+            "hz": 220.0,
+            "muted": false,
+            "t": 17.647,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.0,
+            "hz": 261.62,
+            "muted": false,
+            "t": 17.663,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.75,
+            "hz": 293.66,
+            "muted": false,
+            "t": 17.679,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.82,
+            "hz": 220.0,
+            "muted": false,
+            "t": 18.971,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.12,
+            "hz": 261.62,
+            "muted": false,
+            "t": 18.987,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.73,
+            "hz": 293.66,
+            "muted": false,
+            "t": 19.003,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.05,
+            "hz": 220.0,
+            "muted": false,
+            "t": 19.412,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.75,
+            "hz": 261.62,
+            "muted": false,
+            "t": 19.428,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.07,
+            "hz": 293.66,
+            "muted": false,
+            "t": 19.444,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.085,
+            "hz": 220.0,
+            "muted": true,
+            "t": 19.853,
+            "vel": 0.42
+          },
+          {
+            "dur": 0.86,
+            "hz": 220.0,
+            "muted": false,
+            "t": 20.294,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.74,
+            "hz": 261.62,
+            "muted": false,
+            "t": 20.31,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.1,
+            "hz": 293.66,
+            "muted": false,
+            "t": 20.326,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.67,
+            "hz": 220.0,
+            "muted": false,
+            "t": 20.735,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.66,
+            "hz": 261.62,
+            "muted": false,
+            "t": 20.751,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.99,
+            "hz": 293.66,
+            "muted": false,
+            "t": 20.767,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.68,
+            "hz": 146.83,
+            "muted": false,
+            "t": 21.176,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.86,
+            "hz": 174.61,
+            "muted": false,
+            "t": 21.192,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.16,
+            "hz": 220.0,
+            "muted": false,
+            "t": 21.208,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.99,
+            "hz": 146.83,
+            "muted": false,
+            "t": 21.618,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.7,
+            "hz": 174.61,
+            "muted": false,
+            "t": 21.634,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.11,
+            "hz": 220.0,
+            "muted": false,
+            "t": 21.65,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.085,
+            "hz": 146.83,
+            "muted": true,
+            "t": 22.5,
+            "vel": 0.36
+          },
+          {
+            "dur": 0.93,
+            "hz": 146.83,
+            "muted": false,
+            "t": 22.941,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.96,
+            "hz": 174.61,
+            "muted": false,
+            "t": 22.957,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.65,
+            "hz": 220.0,
+            "muted": false,
+            "t": 22.973,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.13,
+            "hz": 146.83,
+            "muted": false,
+            "t": 23.824,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.68,
+            "hz": 174.61,
+            "muted": false,
+            "t": 23.84,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.82,
+            "hz": 220.0,
+            "muted": false,
+            "t": 23.856,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.86,
+            "hz": 146.83,
+            "muted": false,
+            "t": 24.265,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.97,
+            "hz": 174.61,
+            "muted": false,
+            "t": 24.281,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.77,
+            "hz": 220.0,
+            "muted": false,
+            "t": 24.297,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.0,
+            "hz": 146.83,
+            "muted": false,
+            "t": 24.706,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.93,
+            "hz": 174.61,
+            "muted": false,
+            "t": 24.722,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.13,
+            "hz": 220.0,
+            "muted": false,
+            "t": 24.738,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.91,
+            "hz": 146.83,
+            "muted": false,
+            "t": 25.588,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.98,
+            "hz": 174.61,
+            "muted": false,
+            "t": 25.604,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.66,
+            "hz": 220.0,
+            "muted": false,
+            "t": 25.62,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.13,
+            "hz": 146.83,
+            "muted": false,
+            "t": 27.353,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.12,
+            "hz": 174.61,
+            "muted": false,
+            "t": 27.369,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.65,
+            "hz": 220.0,
+            "muted": false,
+            "t": 27.385,
+            "vel": 0.43
+          },
+          {
+            "dur": 1.06,
+            "hz": 146.83,
+            "muted": false,
+            "t": 27.794,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.08,
+            "hz": 174.61,
+            "muted": false,
+            "t": 27.81,
+            "vel": 0.3
+          },
+          {
+            "dur": 1.15,
+            "hz": 220.0,
+            "muted": false,
+            "t": 27.826,
+            "vel": 0.3
+          },
+          {
+            "dur": 0.085,
+            "hz": 146.83,
+            "muted": true,
+            "t": 28.022,
+            "vel": 0.46
+          }
+        ],
+        "gain": 0.63,
+        "muted": false,
+        "muted_strum_ratio": 0.31,
+        "muted_strums": 9,
+        "ringing_strums": 36,
+        "strum_density": 0.78,
+        "voice": "acoustic_strum"
+      },
+      "lead": {
+        "density": 0.59,
+        "events": [
+          {
+            "dur": 0.42,
+            "hz": 783.98,
+            "t": 7.5,
+            "vel": 0.39
+          },
+          {
+            "dur": 0.42,
+            "hz": 698.45,
+            "t": 7.941,
+            "vel": 0.47
+          },
+          {
+            "dur": 0.63,
+            "hz": 783.98,
+            "t": 8.382,
+            "vel": 0.45
+          },
+          {
+            "dur": 0.42,
+            "hz": 783.98,
+            "t": 11.471,
+            "vel": 0.45
+          },
+          {
+            "dur": 0.84,
+            "hz": 698.45,
+            "t": 11.912,
+            "vel": 0.36
+          },
+          {
+            "dur": 0.84,
+            "hz": 783.98,
+            "t": 12.794,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.84,
+            "hz": 1046.49,
+            "t": 14.118,
+            "vel": 0.47
+          },
+          {
+            "dur": 0.63,
+            "hz": 783.98,
+            "t": 15.0,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.42,
+            "hz": 698.45,
+            "t": 15.669,
+            "vel": 0.36
+          },
+          {
+            "dur": 0.42,
+            "hz": 783.98,
+            "t": 16.11,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.84,
+            "hz": 783.98,
+            "t": 19.412,
+            "vel": 0.52
+          },
+          {
+            "dur": 0.42,
+            "hz": 1046.49,
+            "t": 21.176,
+            "vel": 0.36
+          },
+          {
+            "dur": 0.63,
+            "hz": 783.98,
+            "t": 22.5,
+            "vel": 0.54
+          },
+          {
+            "dur": 0.84,
+            "hz": 1046.49,
+            "t": 25.147,
+            "vel": 0.44
+          },
+          {
+            "dur": 0.84,
+            "hz": 783.98,
+            "t": 26.029,
+            "vel": 0.48
+          },
+          {
+            "dur": 0.63,
+            "hz": 698.45,
+            "t": 26.912,
+            "vel": 0.44
+          },
+          {
+            "dur": 0.42,
+            "hz": 783.98,
+            "t": 27.58,
+            "vel": 0.41
+          }
+        ],
+        "gain": 0.54,
+        "motif": [
+          6,
+          3,
+          2,
+          3
+        ],
+        "muted": false,
+        "octave": 2,
+        "voice": "analog_lead"
+      },
+      "pad": {
+        "events": [
+          {
+            "dur": 6.918,
+            "hzs": [
+              146.83,
+              174.61,
+              220.0,
+              439.99
+            ],
+            "t": 0.0,
+            "vel": 0.47
+          },
+          {
+            "dur": 6.918,
+            "hzs": [
+              195.99,
+              246.94,
+              293.66,
+              659.24
+            ],
+            "t": 7.059,
+            "vel": 0.47
+          },
+          {
+            "dur": 6.918,
+            "hzs": [
+              220.0,
+              261.62,
+              293.66,
+              587.32
+            ],
+            "t": 14.118,
+            "vel": 0.47
+          },
+          {
+            "dur": 6.918,
+            "hzs": [
+              146.83,
+              174.61,
+              220.0,
+              523.24
+            ],
+            "t": 21.176,
+            "vel": 0.47
+          }
+        ],
+        "gain": 0.47,
+        "muted": false,
+        "voice": "warm_saw"
+      },
+      "percussion": {
+        "density": 0.52,
+        "events": [
+          {
+            "kind": "kick",
+            "t": 3.529,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 3.529,
+            "vel": 0.14
+          },
+          {
+            "kind": "shaker",
+            "t": 3.971,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 4.412,
+            "vel": 0.25
+          },
+          {
+            "kind": "shaker",
+            "t": 4.853,
+            "vel": 0.14
+          },
+          {
+            "kind": "kick",
+            "t": 5.294,
+            "vel": 0.34
+          },
+          {
+            "kind": "rim",
+            "t": 6.176,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 7.059,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 7.059,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 7.941,
+            "vel": 0.25
+          },
+          {
+            "kind": "shaker",
+            "t": 8.382,
+            "vel": 0.14
+          },
+          {
+            "kind": "kick",
+            "t": 8.824,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 8.824,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 9.706,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 10.588,
+            "vel": 0.34
+          },
+          {
+            "kind": "rim",
+            "t": 11.471,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 12.353,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 12.353,
+            "vel": 0.14
+          },
+          {
+            "kind": "shaker",
+            "t": 12.794,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 13.235,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 14.118,
+            "vel": 0.34
+          },
+          {
+            "kind": "rim",
+            "t": 15.0,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 15.882,
+            "vel": 0.34
+          },
+          {
+            "kind": "rim",
+            "t": 16.765,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 17.647,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 17.647,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 18.529,
+            "vel": 0.25
+          },
+          {
+            "kind": "shaker",
+            "t": 18.971,
+            "vel": 0.14
+          },
+          {
+            "kind": "kick",
+            "t": 19.412,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 19.412,
+            "vel": 0.14
+          },
+          {
+            "kind": "shaker",
+            "t": 19.853,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 20.294,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 21.176,
+            "vel": 0.34
+          },
+          {
+            "kind": "rim",
+            "t": 22.059,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 22.941,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 23.382,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 23.824,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 24.706,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 25.147,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 25.588,
+            "vel": 0.25
+          },
+          {
+            "kind": "kick",
+            "t": 26.471,
+            "vel": 0.34
+          },
+          {
+            "kind": "shaker",
+            "t": 26.471,
+            "vel": 0.14
+          },
+          {
+            "kind": "rim",
+            "t": 27.353,
+            "vel": 0.25
+          },
+          {
+            "kind": "shaker",
+            "t": 27.794,
+            "vel": 0.14
+          }
+        ],
+        "gain": 0.4,
+        "kit": "cabin_wood",
+        "muted": false
+      }
+    },
+    "version": 2,
+    "wind_bed": 0.41
+  }
+}
