@@ -1,0 +1,18 @@
+{
+  "id": 39,
+  "title": "A Speck in the Snow",
+  "recipe": {
+    "effort": "long",
+    "figure_kind": "fox",
+    "mark": "few_strokes",
+    "orientation": "landscape",
+    "palette": "granite_fog",
+    "practice_level": 0.325,
+    "renderer": 1,
+    "subject": "figure",
+    "weather": "snow"
+  },
+  "critique": "The lone fox sitting under the muted gray sky captures a nice quiet solitude, but the ground feels a bit cluttered with repetitive light ovals. The granite landscape sits flat against the horizon instead of carrying weight.",
+  "next_time": "Scrape away half those ground ovals and use sharp, dark angles for the ridge.",
+  "wall_slot": null
+}
