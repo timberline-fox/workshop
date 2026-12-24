@@ -1,0 +1,18 @@
+{
+  "id": 38,
+  "title": "Frozen Eye in Gray",
+  "recipe": {
+    "effort": "sitting",
+    "figure_kind": "fox",
+    "mark": "soft_washes",
+    "orientation": "landscape",
+    "palette": "glacial_tarn",
+    "practice_level": 0.29,
+    "renderer": 1,
+    "subject": "glacial_tarn",
+    "weather": "snow"
+  },
+  "critique": "The central oval tarn feels a bit too tidily stamped into the snow, missing the wild edge of actual ice. The cool slate palette hits the mood right, even if the flat background hills are terribly lazy.",
+  "next_time": "Break up the neat oval outline with jagged shorelines and irregular snowdrifts.",
+  "wall_slot": null
+}
