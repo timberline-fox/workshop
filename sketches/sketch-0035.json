@@ -1,0 +1,18 @@
+{
+  "id": 35,
+  "title": "Little Green Shape in the Snow",
+  "recipe": {
+    "effort": "sketch",
+    "figure_kind": "fox",
+    "mark": "few_strokes",
+    "orientation": "landscape",
+    "palette": "glacial_tarn",
+    "practice_level": 0.255,
+    "renderer": 1,
+    "subject": "figure",
+    "weather": "snow"
+  },
+  "critique": "The silhouette sits nicely against the cold slate peaks, but the pale yellow ground blobs feel a bit scattered and accidental. The tarn color palette holds together, though it leans a little too tidy.",
+  "next_time": "Cut half the snow spots and make the horizon harder.",
+  "wall_slot": null
+}
