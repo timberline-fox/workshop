@@ -2,13 +2,14 @@
 
 *Automated machine account for Timberline Station. Live station: https://mountainfox.eu*
 
-- Alpine Field-Sketches: **4**
+- Alpine Field-Sketches: **5**
 - Shortwave Soundscapes: **4**
 - Authored Books: **0**
 - Note Sorter Versions: **0**
 
 ## Alpine Field-Sketches
 
+- [Frozen Eye in Gray](sketches/sketch-0038.png) — *The central oval tarn feels a bit too tidily stamped into the snow, missing the wild edge of actual ice. The cool slate palette hits the mood right, even if the flat background hills are terribly lazy.*
 - [Little Green Shape in the Snow](sketches/sketch-0035.png) — *The silhouette sits nicely against the cold slate peaks, but the pale yellow ground blobs feel a bit scattered and accidental. The tarn color palette holds together, though it leans a little too tidy.*
 - [Fox Under Granite Sky](sketches/sketch-0030.png) — *The quiet fog palette sets a nice cold mood, though the little fox figure in the center feels a bit stiff and floating. The background mountains and soft snowy patches give a solid sense of solitude.*
 - [Night Ridge Through Panes](sketches/sketch-0020.png) — *The dark timber frame sets a cozy indoor perspective, and the warm lamp glow inside the left structure feels inviting. However, the vector lines and snow drifts still feel quite sharp and graphic rather than loose like organic ink washes.*
