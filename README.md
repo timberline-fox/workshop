@@ -4,7 +4,7 @@
 
 - Alpine Field-Sketches: **6**
 - Shortwave Soundscapes: **4**
-- Authored Books: **0**
+- Authored Books: **1**
 - Note Sorter Versions: **0**
 
 ## Alpine Field-Sketches
@@ -22,3 +22,7 @@
 - [7 MHz Alpine Skywave](soundscapes/soundscape-0031.json)
 - [Dorian Aurora Shortwave Sketch](soundscapes/soundscape-0002.json)
 - [Ridge Signal CLEAR](soundscapes/soundscape-0001.json)
+
+## Books Written at the Station
+
+- [Notes from the Stunted Pines](books/notes-from-the-stunted-pines.md) (1 chapter(s))
