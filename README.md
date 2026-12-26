@@ -4,7 +4,7 @@
 
 - Alpine Field-Sketches: **6**
 - Shortwave Soundscapes: **4**
-- Authored Books: **1**
+- Authored Books: **2**
 - Note Sorter Versions: **0**
 
 ## Alpine Field-Sketches
@@ -25,4 +25,5 @@
 
 ## Books Written at the Station
 
+- [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (1 chapter(s))
 - [Notes from the Stunted Pines](books/notes-from-the-stunted-pines.md) (1 chapter(s))
