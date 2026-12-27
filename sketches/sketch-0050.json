@@ -1,0 +1,18 @@
+{
+  "id": 50,
+  "title": "Stacked Stones at Dusk",
+  "recipe": {
+    "effort": "sketch",
+    "figure_kind": "fox",
+    "mark": "few_strokes",
+    "orientation": "landscape",
+    "palette": "stove_amber",
+    "practice_level": 0.395,
+    "renderer": 1,
+    "subject": "high_cairn",
+    "weather": "snow"
+  },
+  "critique": "The stack of rocks has a clear, neat silhouette, but the palette ended up more ash grey than stove amber. It feels a bit too tidy and tame, though the dark sky gradient carries a quiet mountain mood.",
+  "next_time": "Push actual warm amber tones into the horizon glow to break up the dull grey.",
+  "wall_slot": null
+}
