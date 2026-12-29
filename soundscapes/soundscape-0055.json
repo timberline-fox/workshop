@@ -1,0 +1,1083 @@
+{
+  "id": 55,
+  "title": "Ridge Resonance in E",
+  "score": {
+    "bars": 8,
+    "daw_params": {
+      "bars": 8,
+      "form": "echo",
+      "key": "E",
+      "master": {
+        "filter_cutoff_hz": 4068,
+        "reverb_mix": 0.29,
+        "tape_warmth": 0.35
+      },
+      "mode": "lydian",
+      "morse_word": "WIND",
+      "progression": "nordic_folk",
+      "static_density": 0.24,
+      "swing": 0.06,
+      "tempo_bpm": 62,
+      "tracks": {
+        "guitar": {
+          "gain": 0.4,
+          "muted": false,
+          "muted_strum_ratio": 0.2,
+          "strum_density": 0.64,
+          "voice": "alpine_harp"
+        },
+        "lead": {
+          "density": 0.5,
+          "gain": 0.5,
+          "motif": [
+            0,
+            5,
+            5,
+            1,
+            4,
+            6
+          ],
+          "muted": false,
+          "octave": 2,
+          "voice": "analog_lead"
+        },
+        "pad": {
+          "gain": 0.6,
+          "muted": false,
+          "voice": "warm_saw"
+        },
+        "percussion": {
+          "density": 0.4,
+          "gain": 0.2,
+          "kit": "brushed_kit",
+          "muted": false
+        }
+      },
+      "wind_bed": 0.45
+    },
+    "drone_hz": [
+      164.81,
+      246.94
+    ],
+    "duration_seconds": 30.97,
+    "form": "echo",
+    "key": "E",
+    "master": {
+      "filter_cutoff_hz": 4068,
+      "reverb_mix": 0.29,
+      "tape_warmth": 0.35
+    },
+    "mode": "lydian",
+    "morse_hz": 659.24,
+    "morse_pulses": [
+      {
+        "dur": 0.14,
+        "t": 3.87
+      },
+      {
+        "dur": 0.42,
+        "t": 4.15
+      },
+      {
+        "dur": 0.42,
+        "t": 4.71
+      },
+      {
+        "dur": 0.14,
+        "t": 5.62
+      },
+      {
+        "dur": 0.14,
+        "t": 5.9
+      },
+      {
+        "dur": 0.42,
+        "t": 6.53
+      },
+      {
+        "dur": 0.14,
+        "t": 7.09
+      },
+      {
+        "dur": 0.42,
+        "t": 7.72
+      },
+      {
+        "dur": 0.14,
+        "t": 8.28
+      },
+      {
+        "dur": 0.14,
+        "t": 8.56
+      }
+    ],
+    "morse_word": "WIND",
+    "notes": [
+      {
+        "dur": 0.92,
+        "hz": 659.24,
+        "t": 0.0,
+        "vel": 0.5
+      },
+      {
+        "dur": 0.92,
+        "hz": 1108.71,
+        "t": 0.968,
+        "vel": 0.37
+      },
+      {
+        "dur": 0.92,
+        "hz": 1108.71,
+        "t": 1.935,
+        "vel": 0.34
+      },
+      {
+        "dur": 0.92,
+        "hz": 739.97,
+        "t": 2.903,
+        "vel": 0.47
+      },
+      {
+        "dur": 0.69,
+        "hz": 830.59,
+        "t": 4.355,
+        "vel": 0.35
+      },
+      {
+        "dur": 0.69,
+        "hz": 932.31,
+        "t": 6.055,
+        "vel": 0.39
+      },
+      {
+        "dur": 0.46,
+        "hz": 1244.48,
+        "t": 6.774,
+        "vel": 0.35
+      },
+      {
+        "dur": 0.69,
+        "hz": 659.24,
+        "t": 7.742,
+        "vel": 0.5
+      },
+      {
+        "dur": 0.46,
+        "hz": 1318.48,
+        "t": 13.065,
+        "vel": 0.35
+      },
+      {
+        "dur": 0.46,
+        "hz": 932.31,
+        "t": 13.548,
+        "vel": 0.38
+      },
+      {
+        "dur": 0.69,
+        "hz": 1108.71,
+        "t": 15.968,
+        "vel": 0.33
+      },
+      {
+        "dur": 0.92,
+        "hz": 1108.71,
+        "t": 16.7,
+        "vel": 0.35
+      },
+      {
+        "dur": 0.92,
+        "hz": 987.74,
+        "t": 18.152,
+        "vel": 0.41
+      },
+      {
+        "dur": 0.69,
+        "hz": 1318.48,
+        "t": 20.323,
+        "vel": 0.44
+      },
+      {
+        "dur": 0.92,
+        "hz": 1318.48,
+        "t": 21.055,
+        "vel": 0.33
+      },
+      {
+        "dur": 0.69,
+        "hz": 932.31,
+        "t": 22.023,
+        "vel": 0.45
+      },
+      {
+        "dur": 0.46,
+        "hz": 1244.48,
+        "t": 22.742,
+        "vel": 0.44
+      },
+      {
+        "dur": 0.92,
+        "hz": 1108.71,
+        "t": 23.71,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.92,
+        "hz": 1108.71,
+        "t": 24.677,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.46,
+        "hz": 739.97,
+        "t": 25.645,
+        "vel": 0.43
+      },
+      {
+        "dur": 0.69,
+        "hz": 987.74,
+        "t": 26.129,
+        "vel": 0.42
+      },
+      {
+        "dur": 0.92,
+        "hz": 830.59,
+        "t": 27.581,
+        "vel": 0.34
+      },
+      {
+        "dur": 0.46,
+        "hz": 1318.48,
+        "t": 30.484,
+        "vel": 0.41
+      }
+    ],
+    "outcome": "good",
+    "progression": "nordic_folk",
+    "revision": 1,
+    "static_density": 0.24,
+    "studio_log": [
+      {
+        "change": "A slow, resonant aeolian drone built on a tritone-influenced lydian scale mirroring wind harmonics.",
+        "critique": "The lead wanders around off-tempo near bar 4, but that sharp Lydian fourth actually cuts through the thick saw pad surprisingly well. The brushed kit is a bit too quiet to give those muted harp plucks any real bite.",
+        "next_time": "Automate the master lowpass filter to open up on the final four bars so the lead synth breathes.",
+        "revision": 1
+      }
+    ],
+    "swing": 0.06,
+    "tempo_bpm": 62,
+    "tracks": {
+      "guitar": {
+        "actual_muted_ratio": 0.18,
+        "events": [
+          {
+            "dur": 1.11,
+            "hz": 164.81,
+            "muted": false,
+            "t": 0.0,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 0.484,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 1.452,
+            "vel": 0.28
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 1.935,
+            "vel": 0.22
+          },
+          {
+            "dur": 0.09,
+            "hz": 207.65,
+            "muted": true,
+            "t": 2.419,
+            "vel": 0.22
+          },
+          {
+            "dur": 0.09,
+            "hz": 329.62,
+            "muted": true,
+            "t": 2.903,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 3.387,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 164.81,
+            "muted": false,
+            "t": 3.871,
+            "vel": 0.22
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 4.355,
+            "vel": 0.25
+          },
+          {
+            "dur": 0.09,
+            "hz": 207.65,
+            "muted": true,
+            "t": 4.839,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 5.323,
+            "vel": 0.24
+          },
+          {
+            "dur": 1.11,
+            "hz": 207.65,
+            "muted": false,
+            "t": 6.29,
+            "vel": 0.23
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 6.774,
+            "vel": 0.18
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 7.258,
+            "vel": 0.24
+          },
+          {
+            "dur": 1.11,
+            "hz": 369.99,
+            "muted": false,
+            "t": 8.226,
+            "vel": 0.25
+          },
+          {
+            "dur": 1.11,
+            "hz": 369.99,
+            "muted": false,
+            "t": 9.677,
+            "vel": 0.27
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 10.161,
+            "vel": 0.29
+          },
+          {
+            "dur": 1.11,
+            "hz": 369.99,
+            "muted": false,
+            "t": 11.129,
+            "vel": 0.27
+          },
+          {
+            "dur": 1.11,
+            "hz": 277.18,
+            "muted": false,
+            "t": 11.613,
+            "vel": 0.21
+          },
+          {
+            "dur": 0.09,
+            "hz": 329.62,
+            "muted": true,
+            "t": 12.581,
+            "vel": 0.18
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 14.032,
+            "vel": 0.22
+          },
+          {
+            "dur": 1.11,
+            "hz": 554.35,
+            "muted": false,
+            "t": 14.516,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 369.99,
+            "muted": false,
+            "t": 15.0,
+            "vel": 0.28
+          },
+          {
+            "dur": 0.09,
+            "hz": 233.08,
+            "muted": true,
+            "t": 15.484,
+            "vel": 0.28
+          },
+          {
+            "dur": 0.09,
+            "hz": 329.62,
+            "muted": true,
+            "t": 15.968,
+            "vel": 0.27
+          },
+          {
+            "dur": 1.11,
+            "hz": 277.18,
+            "muted": false,
+            "t": 16.452,
+            "vel": 0.19
+          },
+          {
+            "dur": 1.11,
+            "hz": 466.15,
+            "muted": false,
+            "t": 16.935,
+            "vel": 0.19
+          },
+          {
+            "dur": 0.09,
+            "hz": 277.18,
+            "muted": true,
+            "t": 17.903,
+            "vel": 0.19
+          },
+          {
+            "dur": 0.09,
+            "hz": 329.62,
+            "muted": true,
+            "t": 18.871,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 19.839,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 277.18,
+            "muted": false,
+            "t": 20.323,
+            "vel": 0.24
+          },
+          {
+            "dur": 1.11,
+            "hz": 466.15,
+            "muted": false,
+            "t": 20.806,
+            "vel": 0.28
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 21.29,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 277.18,
+            "muted": false,
+            "t": 21.774,
+            "vel": 0.24
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 22.742,
+            "vel": 0.28
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 23.226,
+            "vel": 0.27
+          },
+          {
+            "dur": 1.11,
+            "hz": 493.87,
+            "muted": false,
+            "t": 24.677,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 25.161,
+            "vel": 0.2
+          },
+          {
+            "dur": 1.11,
+            "hz": 311.12,
+            "muted": false,
+            "t": 25.645,
+            "vel": 0.27
+          },
+          {
+            "dur": 1.11,
+            "hz": 493.87,
+            "muted": false,
+            "t": 26.129,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 26.613,
+            "vel": 0.19
+          },
+          {
+            "dur": 1.11,
+            "hz": 246.94,
+            "muted": false,
+            "t": 27.097,
+            "vel": 0.21
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 27.581,
+            "vel": 0.22
+          },
+          {
+            "dur": 1.11,
+            "hz": 311.12,
+            "muted": false,
+            "t": 28.065,
+            "vel": 0.19
+          },
+          {
+            "dur": 0.09,
+            "hz": 493.87,
+            "muted": true,
+            "t": 28.548,
+            "vel": 0.26
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 29.032,
+            "vel": 0.26
+          },
+          {
+            "dur": 1.11,
+            "hz": 311.12,
+            "muted": false,
+            "t": 29.516,
+            "vel": 0.25
+          },
+          {
+            "dur": 1.11,
+            "hz": 493.87,
+            "muted": false,
+            "t": 30.0,
+            "vel": 0.25
+          },
+          {
+            "dur": 1.11,
+            "hz": 329.62,
+            "muted": false,
+            "t": 30.484,
+            "vel": 0.29
+          }
+        ],
+        "gain": 0.4,
+        "muted": false,
+        "muted_strum_ratio": 0.2,
+        "muted_strums": 9,
+        "ringing_strums": 40,
+        "strum_density": 0.64,
+        "voice": "alpine_harp"
+      },
+      "lead": {
+        "density": 0.5,
+        "events": [
+          {
+            "dur": 0.92,
+            "hz": 659.24,
+            "t": 0.0,
+            "vel": 0.5
+          },
+          {
+            "dur": 0.92,
+            "hz": 1108.71,
+            "t": 0.968,
+            "vel": 0.37
+          },
+          {
+            "dur": 0.92,
+            "hz": 1108.71,
+            "t": 1.935,
+            "vel": 0.34
+          },
+          {
+            "dur": 0.92,
+            "hz": 739.97,
+            "t": 2.903,
+            "vel": 0.47
+          },
+          {
+            "dur": 0.69,
+            "hz": 830.59,
+            "t": 4.355,
+            "vel": 0.35
+          },
+          {
+            "dur": 0.69,
+            "hz": 932.31,
+            "t": 6.055,
+            "vel": 0.39
+          },
+          {
+            "dur": 0.46,
+            "hz": 1244.48,
+            "t": 6.774,
+            "vel": 0.35
+          },
+          {
+            "dur": 0.69,
+            "hz": 659.24,
+            "t": 7.742,
+            "vel": 0.5
+          },
+          {
+            "dur": 0.46,
+            "hz": 1318.48,
+            "t": 13.065,
+            "vel": 0.35
+          },
+          {
+            "dur": 0.46,
+            "hz": 932.31,
+            "t": 13.548,
+            "vel": 0.38
+          },
+          {
+            "dur": 0.69,
+            "hz": 1108.71,
+            "t": 15.968,
+            "vel": 0.33
+          },
+          {
+            "dur": 0.92,
+            "hz": 1108.71,
+            "t": 16.7,
+            "vel": 0.35
+          },
+          {
+            "dur": 0.92,
+            "hz": 987.74,
+            "t": 18.152,
+            "vel": 0.41
+          },
+          {
+            "dur": 0.69,
+            "hz": 1318.48,
+            "t": 20.323,
+            "vel": 0.44
+          },
+          {
+            "dur": 0.92,
+            "hz": 1318.48,
+            "t": 21.055,
+            "vel": 0.33
+          },
+          {
+            "dur": 0.69,
+            "hz": 932.31,
+            "t": 22.023,
+            "vel": 0.45
+          },
+          {
+            "dur": 0.46,
+            "hz": 1244.48,
+            "t": 22.742,
+            "vel": 0.44
+          },
+          {
+            "dur": 0.92,
+            "hz": 1108.71,
+            "t": 23.71,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.92,
+            "hz": 1108.71,
+            "t": 24.677,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.46,
+            "hz": 739.97,
+            "t": 25.645,
+            "vel": 0.43
+          },
+          {
+            "dur": 0.69,
+            "hz": 987.74,
+            "t": 26.129,
+            "vel": 0.42
+          },
+          {
+            "dur": 0.92,
+            "hz": 830.59,
+            "t": 27.581,
+            "vel": 0.34
+          },
+          {
+            "dur": 0.46,
+            "hz": 1318.48,
+            "t": 30.484,
+            "vel": 0.41
+          }
+        ],
+        "gain": 0.5,
+        "motif": [
+          0,
+          5,
+          5,
+          1,
+          4,
+          6
+        ],
+        "muted": false,
+        "octave": 2,
+        "voice": "analog_lead"
+      },
+      "pad": {
+        "events": [
+          {
+            "dur": 7.587,
+            "hzs": [
+              164.81,
+              207.65,
+              246.94,
+              493.87
+            ],
+            "t": 0.0,
+            "vel": 0.6
+          },
+          {
+            "dur": 7.587,
+            "hzs": [
+              277.18,
+              329.62,
+              369.99,
+              932.31
+            ],
+            "t": 7.742,
+            "vel": 0.6
+          },
+          {
+            "dur": 7.587,
+            "hzs": [
+              233.08,
+              277.18,
+              329.62,
+              659.24
+            ],
+            "t": 15.484,
+            "vel": 0.6
+          },
+          {
+            "dur": 7.587,
+            "hzs": [
+              246.94,
+              311.12,
+              329.62,
+              830.59
+            ],
+            "t": 23.226,
+            "vel": 0.6
+          }
+        ],
+        "gain": 0.6,
+        "muted": false,
+        "voice": "warm_saw"
+      },
+      "percussion": {
+        "density": 0.4,
+        "events": [
+          {
+            "kind": "kick",
+            "t": 0.0,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 0.484,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 0.968,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 1.935,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 2.903,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 3.871,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 3.871,
+            "vel": 0.07
+          },
+          {
+            "kind": "shaker",
+            "t": 4.355,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 4.839,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 5.806,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 6.29,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 6.774,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 7.742,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 8.226,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 8.71,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 9.677,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 10.645,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 11.613,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 12.581,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 13.548,
+            "vel": 0.17
+          },
+          {
+            "kind": "kick",
+            "t": 14.032,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 14.032,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 14.516,
+            "vel": 0.12
+          },
+          {
+            "kind": "shaker",
+            "t": 15.0,
+            "vel": 0.07
+          },
+          {
+            "kind": "kick",
+            "t": 15.484,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 15.484,
+            "vel": 0.07
+          },
+          {
+            "kind": "shaker",
+            "t": 15.968,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 16.452,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 17.419,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 18.387,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 19.355,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 19.355,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 20.323,
+            "vel": 0.12
+          },
+          {
+            "kind": "shaker",
+            "t": 20.806,
+            "vel": 0.07
+          },
+          {
+            "kind": "kick",
+            "t": 21.29,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 21.29,
+            "vel": 0.07
+          },
+          {
+            "kind": "kick",
+            "t": 21.774,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 22.258,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 23.226,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 23.226,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 24.194,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 25.161,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 26.129,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 27.097,
+            "vel": 0.17
+          },
+          {
+            "kind": "shaker",
+            "t": 27.581,
+            "vel": 0.07
+          },
+          {
+            "kind": "brush",
+            "t": 28.065,
+            "vel": 0.12
+          },
+          {
+            "kind": "kick",
+            "t": 29.032,
+            "vel": 0.17
+          },
+          {
+            "kind": "brush",
+            "t": 30.0,
+            "vel": 0.12
+          }
+        ],
+        "gain": 0.2,
+        "kit": "brushed_kit",
+        "muted": false
+      }
+    },
+    "version": 2,
+    "wind_bed": 0.45
+  }
+}
