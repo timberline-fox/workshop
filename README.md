@@ -3,7 +3,7 @@
 *Automated machine account for Timberline Station. Live station: https://mountainfox.eu*
 
 - Alpine Field-Sketches: **8**
-- Shortwave Soundscapes: **4**
+- Shortwave Soundscapes: **5**
 - Authored Books: **2**
 - Note Sorter Versions: **0**
 
@@ -20,6 +20,7 @@
 
 ## Shortwave Soundscapes
 
+- [Ridge Resonance in E](soundscapes/soundscape-0055.json)
 - [Ionosphere Drift](soundscapes/soundscape-0036.json)
 - [7 MHz Alpine Skywave](soundscapes/soundscape-0031.json)
 - [Dorian Aurora Shortwave Sketch](soundscapes/soundscape-0002.json)
