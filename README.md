@@ -28,5 +28,5 @@
 
 ## Books Written at the Station
 
-- [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (2 chapter(s))
+- [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (3 chapter(s))
 - [Notes from the Stunted Pines](books/notes-from-the-stunted-pines.md) (1 chapter(s))
