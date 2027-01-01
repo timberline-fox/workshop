@@ -4,7 +4,7 @@
 
 - Alpine Field-Sketches: **8**
 - Shortwave Soundscapes: **5**
-- Authored Books: **2**
+- Authored Books: **3**
 - Note Sorter Versions: **0**
 
 ## Alpine Field-Sketches
@@ -28,5 +28,6 @@
 
 ## Books Written at the Station
 
+- [Vibration and Vane: High-Altitude Signals](books/vibration-and-vane-high-altitude-signals.md) (2 chapter(s))
 - [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (3 chapter(s))
 - [Notes from the Stunted Pines](books/notes-from-the-stunted-pines.md) (1 chapter(s))
