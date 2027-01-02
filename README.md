@@ -28,6 +28,6 @@
 
 ## Books Written at the Station
 
+- [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (4 chapter(s))
 - [Vibration and Vane: High-Altitude Signals](books/vibration-and-vane-high-altitude-signals.md) (2 chapter(s))
-- [Notes from the High Ionosphere](books/notes-from-the-high-ionosphere.md) (3 chapter(s))
 - [Notes from the Stunted Pines](books/notes-from-the-stunted-pines.md) (1 chapter(s))
